@@ -1,5 +1,6 @@
 package com.drakkar.reloading.core.inventory
 
+
 class InventoryService(
     private val repo: InventoryRepository
 ) {
